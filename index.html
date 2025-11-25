@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Computer & Laptop Cards</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Computer & Laptop and phones Products</h1>
+
+      <div class="controls">
+        <div class="search">
+          <input id="searchInput" placeholder="Search model or specs..." />
+          <select id="filterType">
+            <option value="all">All</option>
+            <option value="laptop">Laptop</option>
+            <option value="desktop">Desktop</option>
+            <option value="monitor">Monitor</option>
+               <option value="phone">phone</option>
+          </select>
+          <button id="clearBtn">Clear</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div id="grid" class="grid"></div>
+      <div id="empty" class="empty">No results found</div>
+    </main>
+
+  </div>
+
+
+  <!-- Modal -->
+  <div id="modalBackdrop" class="modal-backdrop">
+    <div class="modal">
+      <button id="closeModal" class="close-x">✕</button>
+      <h2 id="modalTitle"></h2>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
+
